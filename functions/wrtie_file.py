@@ -8,7 +8,7 @@ def write_file(working_directory, file_path, content):
 
     try:
         if not valid_file_path:
-            raise RuntimeError(f'Error: Cannot read "{file_path}" as it is outside the permitted working directory')
+            raise RuntimeError(f'Error: Cannot write "{file_path}" as it is outside the permitted working directory')
         if os.path.isdir(target_file_path):
             raise RuntimeError(f'Error: Cannot write to "{file_path}" as it is a directory')
         
